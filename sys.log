@@ -1,0 +1,8 @@
+kernel: myapp[456]: segfault at 0000000000000000
+systemd: CPU usage is 85%
+systemd: CPU usage is 45%
+kernel: browser_app[789]: segfault
+systemd: CPU usage is 92%
+kernel: myapp[123]: segfault
+systemd: CPU usage is 20%
+kernel: server_daemon[111]: segfault

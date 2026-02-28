@@ -1,0 +1,8 @@
+# Log Analyzer Project Requirements
+
+To compile and run this project successfully on Windows, you will need the following dependencies:
+
+1. **Windows Subsystem for Linux (WSL)** - Since the project involves typical Linux system libraries and the Windows Clang setup lacked the visual studio C++ headers, WSL is used to provide the Linux environment.
+2. **g++ (GNU C++ Compiler)** - This must be installed inside your WSL environment (e.g., run `sudo apt update && sudo apt install g++` inside WSL).
+3. **C++11 Standard** - The compiler must support the C++11 standard.
+4. **pthread Library** - The project uses standard C++ threads, which requires POSIX thread support (`-pthread`) to compile successfully in Linux.

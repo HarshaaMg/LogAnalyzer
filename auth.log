@@ -1,0 +1,6 @@
+sshd[124]: Failed password for invalid user admin from 192.168.1.100 port 22
+sshd[125]: Accepted password for user from 192.168.1.50 port 22
+sshd[126]: Failed password for root from 10.0.0.5 port 22
+sshd[127]: Failed password for user from 192.168.1.100 port 22
+sshd[128]: Failed password for test from 192.168.1.100 port 22
+sshd[129]: Failed password for admin from 10.0.0.8 port 22
